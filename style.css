@@ -7,7 +7,7 @@ body {
 }
 
 header {
-    background-color: #00C4C4;
+    background-color: #2563eb;
     padding: 15px;
     box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
 }
@@ -37,7 +37,7 @@ header {
 label {
     display: block;
     margin: 10px 0;
-    color: #00C4C4;
+    color: #2563eb;
     font-size: 20px;
     cursor: pointer;
 }
@@ -54,10 +54,12 @@ button {
 }
 button {
     cursor: pointer;
-    background-color: rgb(0, 255, 255);
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #125dff;
     color: black;
     border: none;
-    border-radius: 20px;
+    border-radius: 19px;
     transition: background-color 0.3s ease;
 }
 
@@ -70,5 +72,5 @@ button:hover {
     margin-top: 20px;
     font-size: 18px;
     font-weight: bold;
-    color: rgb(0, 255, 255);
+    color: #2563eb;
 }
